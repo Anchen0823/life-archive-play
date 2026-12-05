@@ -1,0 +1,1 @@
+import{t as s,a as i,b as l}from"./index-min5pbeO.js";import"./index-CsVlQHkp.js";import"./pool-layout-BPgNWFr8.js";function f(){return s.map(({id:t,name:a,scientificName:o,category:r,scenes:e,lifeStages:n})=>({id:t,name:a,scientificName:o,category:r,illustration:{...e[0],lifeStage:n[0],bodyPlan:l(t),assetVersion:i}}))}export{f as currentCatalogue};

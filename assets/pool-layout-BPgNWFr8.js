@@ -1,0 +1,1 @@
+const n=[{category:"animal",count:200,weight:15n},{category:"prehistoric",count:50,weight:15n},{category:"plant",count:130,weight:1n},{category:"fungus",count:45,weight:6n},{category:"microbe",count:75,weight:8n},{category:"plant",count:1500,weight:1n}],e=n.reduce((c,t)=>c+BigInt(t.count)*t.weight,0n);export{e as c,n as r};

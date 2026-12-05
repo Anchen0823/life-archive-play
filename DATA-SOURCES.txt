@@ -1,0 +1,27 @@
+# 第三版植物档案
+
+本版在 v2 的 500 个模板后增加 1,500 个植物种，覆盖 197 科、807 属。物种沿用 USDA 快照中的接受学名，每条都有 USDA 标识、分布地点、生长型、标本画面和资料链接。1,064 种有来源明确的中文名。其余 436 种沿用来源俗名，缺失时显示学名。
+
+| 资料 | 固定版本 | 用途和权利 |
+|---|---|---|
+| USDA NRCS, National Plant Data Team, *The PLANTS Database* | 2016-02-23 导出，rOpenSci 数据库镜像提交 `ec5d92084e1049b5ce1406f041e58058eb6d0216` | 使用美国联邦政府公开的植物分类、分布和性状事实，镜像仓库附 MIT 许可。每种链接到 USDA 对应的植物页。[PLANTS](https://plants.usda.gov/) · [数据文件](https://raw.githubusercontent.com/sckott/usdaplantsapi/ec5d92084e1049b5ce1406f041e58058eb6d0216/usdadb_new.sqlite3) · [导入字段与日期](https://github.com/sckott/usdaplantsapi/blob/ec5d92084e1049b5ce1406f041e58058eb6d0216/import_new.sql) · [许可](https://github.com/sckott/usdaplantsapi/blob/ec5d92084e1049b5ce1406f041e58058eb6d0216/LICENSE.md) |
+| U.S. Army Corps of Engineers, *National Wetland Plant List* | 2020 v1，DanielGale 转录快照 `1984b0c8bab4faaf3243b40271bf58c9797b5081` | 使用美国联邦政府公开的区域湿地指示等级，镜像仓库附 MIT 许可。1,055 种通过完整学名匹配，卡上地名随所选评级区域显示。[NWPL](https://wetland-plants.sec.usace.army.mil/) · [数据文件](https://raw.githubusercontent.com/DanielGale/nwpl-api/1984b0c8bab4faaf3243b40271bf58c9797b5081/src/data/national_2020v1.json) · [许可](https://github.com/DanielGale/nwpl-api/blob/1984b0c8bab4faaf3243b40271bf58c9797b5081/LICENSE) |
+| Shao K, Chung K (2024), *The National Checklist of Taiwan (Catalogue of Life in Taiwan, TaiCOL)*, TaiBIF | v1.13，2024-07-31 | CC BY 4.0。抽取植物界接受种的学名、中文名，精确匹配 842 条，沿用名录原字形。此项只用于名称匹配。[DOI](https://doi.org/10.15468/auw1kd) · [固定版归档](https://ipt.taibif.tw/archive.do?r=taibnet_com_all&v=1.13) · [许可](https://creativecommons.org/licenses/by/4.0/) |
+| Wikidata contributors, *Wikidata* | 2026-12-05 查询快照 | CC0 1.0。对其余物种按 P225 学名精确查询，提取 222 个中文标签，保留条目 QID；游戏内链接到每一条。查询只保留唯一实体的中文汉字标签，语言顺序为 zh-cn、zh-hans、zh、zh-tw。[许可](https://www.wikidata.org/wiki/Wikidata:Copyright) |
+
+模板构建器按 USDA 接受符号排除异名和种下单位，并排除 USDA 能识别的旧版植物同物异名。优先选有中文名、带生境或性状记录的种，在每个优先组内轮取各属。选择包含美国州级分布的条目，现生草木以多年生记录为主，蕨与藓可无 USDA 年限字段。北美记录含引入种。不同地区可共用俗名，游戏用稳定物种编号和学名区分。
+
+卡面的生境优先按 NWPL 的区域评级描述。缺少评级时用有记录的耐阴性、水生类群，或标明具体微生境未记载。508 种有 USDA 耐阴性与形态性状记录。生长型与科级描述用于生成模拟标本叙事。个体的出生年份取 2000–2015，模板寿命保留空值，卡上的游戏时长沿用显式模拟口径。没有新增观察坐标、个体实测寿命或第三方图像。
+
+## 镜像项目署名
+
+Copyright (c) 2015 The rOpenSci Project
+
+Copyright (c) 2025 DanielGale
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
