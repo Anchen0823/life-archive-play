@@ -1,0 +1,1 @@
+import{d as i,c as m}from"./card-math-D7W0rDsL.js";import{p as s}from"./permutation-ne4dTCD9.js";import"./index-4U6aHeSD.js";import"./service-BogvtPjR.js";import"./index-CjbPF31p.js";import"./pool-layout-BPgNWFr8.js";function u(e,t){const{templates:o,weightTable:p}=i(t),r=m(s(BigInt(e),t),p);return o[r.speciesIndex].id}export{u as speciesIdFor};

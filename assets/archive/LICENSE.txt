@@ -1,4 +1,6 @@
 Noto Sans CJK font subset — Copyright 2010-2012, Google Corporation.
+Font name table: © 2014-2021 Adobe (http://www.adobe.com/).
+Noto Sans CJK SC Regular and Bold, version 2.004.
 
  SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
  ===========================================================
