@@ -4,6 +4,7 @@
 
 首页的地球卡包、纸张色调、像素场景与卡册布局参考《1000亿分之一》社区保存版。生命长河的场景由本项目的像素绘制程序生成。地球包装与自转图集采用 Natural Earth 1:110m land v5.1.2 的公共领域陆地轮廓，由项目合成。
 网站图标由本项目用几何图形绘制。
+首页河谷与枝叶纹样、研究站、观星台、野外探索、十二座展厅、星河与徽章、存档诊断插画为本项目原创程序绘制（第 1 版），随游戏提供。展区组合、复原手记与任务均为模拟设计，不能据此推断物种在野外共现。
 参考版：https://github.com/qiyongzheng/100bcards/tree/107785b2dfb1410c47c14c231ff9020e0640d448ed6007efba33deb8a37dc80c
 Natural Earth：https://www.naturalearthdata.com/about/terms-of-use/
 
@@ -33,6 +34,8 @@ https://www.wikidata.org/wiki/Wikidata:Copyright
 https://creativecommons.org/publicdomain/zero/1.0/
 
 软件
+
+@noble/hashes 2.5.0（Paul Miller，MIT）用于 SHA-256 备份校验与 SHAKE128 观测序列。完整许可随发行包提供。
 
 本发行包的 dependency-licenses.txt 列有实际打包的第三方程序包、版本、著作权声明和许可全文。React DOM 还注明使用 Modernizr 3.0.0pre (Custom Build), MIT。
 https://github.com/Modernizr/Modernizr

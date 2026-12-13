@@ -1,0 +1,1 @@
+import{j as t,S as s}from"./index-BmPRmyDY.js";function a({card:e}){return t.jsx("span",{className:"field-portrait","data-rarity":e.rarity,children:t.jsx(s,{still:!0,scene:e.scene,seed:e.sceneSeed,taxonomy:e.taxonomy})})}export{a as P};
